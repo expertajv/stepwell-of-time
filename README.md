@@ -1,6 +1,6 @@
 # Stepwell of time
 
-A 3D timeline of world history, Indian history and Indian mythology on one spiral path, shaped as a Rajasthani stepwell. The first human ancestors stand at the water, and December 2026 is at ground level.
+A 3D timeline of science, world history, Indian history, Indian mythology and world faiths on one spiral path, shaped as a Rajasthani stepwell. The Big Bang is at the water, and December 2026 is at ground level. Arcs show what led to what and which stories different peoples share.
 
 ## Run it
 
@@ -13,8 +13,10 @@ Then open http://localhost:8000. There is no build step. Three.js r128 and the f
 ## Files
 
 - `data.js`: every event, one per row, sorted by year. Add or edit events here.
+- `links.js`: cause and effect links, shared stories and chains.
+- `check.js`: run `node check.js` after editing events or links. It finds wrong names, bad order and missing models.
 - `models.js`: the small 3D models, built from simple shapes.
 - `main.js`: the spiral, camera, labels and interface.
 - `index.html`: the page and its styles.
 
-Mythology is placed by the Puranic order of ages and labelled as tradition, not as dated archaeology.
+Sacred stories stand at their traditional dates, or where they were first written down, and are labelled as tradition.
